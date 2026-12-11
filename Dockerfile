@@ -1,5 +1,5 @@
 # Base image
-FROM python:3.10-slim-buster
+FROM python:3.10-slim-bookworm
 
 # Install system dependencies
 RUN apt-get update \

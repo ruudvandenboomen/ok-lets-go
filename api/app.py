@@ -170,4 +170,4 @@ def serve_static(filename):
 
 
 if __name__ == "__main__":
-    socketio.run(app, host="0.0.0.0", debug=True)
+    socketio.run(app, host="0.0.0.0", port=int(os.getenv("PORT", 5000)))
